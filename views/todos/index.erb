@@ -1,1 +1,14 @@
-<img src="/img/glhf.png">
+<link rel="stylesheet" href="/style.css">
+
+<h1>Alla Todos</h1>
+
+<div class="todo-grid">
+  <% @todos.each do |todo| %>
+    <div class="todo-card">
+      <h3>
+        <a href="/todos/<%= todo['id'] %>"><%= todo['name'] %></a>
+      </h3>
+      <p><%= todo['description'] %></p>
+    </div>
+  <% end %>
+</div>

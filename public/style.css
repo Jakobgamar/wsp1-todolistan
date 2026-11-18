@@ -5,3 +5,15 @@ body {
   font-size: x-large;
   margin: 1em;
 }
+
+.todo-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.todo-card {
+  border: 1px solid black;
+  padding: 16px;
+  width: 200px;
+}
