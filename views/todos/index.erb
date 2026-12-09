@@ -1,6 +1,9 @@
 <link rel="stylesheet" href="/style.css">
 
-<h1>Alla Todos</h1>
+<h1>Todo-Lista</h1>
+
+<a href="/todos/new">Skapa ny todo</a>
+<br><br>
 
 <div class="todo-grid">
   <% @todos.each do |todo| %>
@@ -9,6 +12,15 @@
         <a href="/todos/<%= todo['id'] %>"><%= todo['name'] %></a>
       </h3>
       <p><%= todo['description'] %></p>
+
+      <form action="/todos/<%= todo['id'] %>/delete" method="post">
+        <button type="submit">Ta bort</button>
+      </form>
+
+      <form action="/todos/<%= todo['id'] %>/edit" method="get">
+        <button type="submit">Ändra</button>
+      </form>
+      
     </div>
   <% end %>
 </div>
